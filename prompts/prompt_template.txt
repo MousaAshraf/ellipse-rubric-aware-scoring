@@ -1,0 +1,19 @@
+Score the complete learner essay on the six criteria below.
+
+SCORING GUIDANCE
+$rubric_block
+
+SCORING AND OUTPUT RULES
+- Scores must be numeric values from 1.0 to 5.0 in increments of 0.5: 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0.
+- Half-point scores represent intermediate judgments between adjacent integer levels; do not invent additional rubric levels.
+- For each criterion, provide a score, self-reported confidence from 0 to 1, one short exact contiguous quotation from the essay, and one concise sentence explaining how the quoted evidence supports your score.
+- Copy the evidence verbatim, including original mistakes. Do not silently correct the essay, add facts or infer demographic information.
+- The JSON object must contain exactly these six keys: cohesion, syntax, vocabulary, phraseology, grammar, conventions.
+- Each key must map to an object with exactly four keys: score (number), confidence (number), evidence (string), justification (string).
+- Output valid JSON only, without Markdown, extra keys or an overall score.
+
+BEGIN ESSAY
+$essay
+END ESSAY
+
+Return the JSON object now.

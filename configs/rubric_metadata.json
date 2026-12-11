@@ -1,0 +1,116 @@
+{
+  "source": "https://raw.githubusercontent.com/scrosseye/ELLIPSE-Corpus/710963bbf1acf23a28e40643d9f937d06f047dd4/ELL_Rubrics.docx",
+  "dataset_revision": "710963bbf1acf23a28e40643d9f937d06f047dd4",
+  "source_sha256": "0c0ac5dfa6ae89c9c99ffe483c13ea4a57e8152a1472797e1fe361c2c203efdc",
+  "citation": "Crossley, S. A., Tian, Y., Baffour, P., Franklin, A., Kim, Y., Morris, W., Benner, B., Picou, A., & Boser, U. (2023). Measuring second language proficiency using the English Language Learner Insight, Proficiency and Skills Evaluation (ELLIPSE) Corpus. International Journal of Learner Corpus Research, 9(2), 248–269. https://doi.org/10.1075/ijlcr.22026.cro",
+  "dataset_license_reported_in_upstream_readme": "CC BY 4.0 (check applicable rubric terms; use noncommercially for the challenge)",
+  "criteria": [
+    "cohesion",
+    "syntax",
+    "vocabulary",
+    "phraseology",
+    "grammar",
+    "conventions"
+  ],
+  "integer_rubric_levels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "allowed_model_output_scores": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0
+  ],
+  "half_point_policy": "Intermediate judgments; not additional source descriptors.",
+  "condition_order": [
+    "full_rubric",
+    "names_only",
+    "shuffled_rubric"
+  ],
+  "shuffle_seed": 42,
+  "shuffle_algorithm": "Python random.Random; reject permutations with fixed points, in fixed criterion order",
+  "mapping_direction": "target displayed level -> original descriptor level",
+  "glossary_policy": "The official shared glossary is retained exactly once in full and shuffled, omitted in names-only. No invented criterion definitions.",
+  "audit": {
+    "source_table_index": 0,
+    "criterion_header_row": 1,
+    "source_level_order": [
+      "5",
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "excluded_column": "Overall",
+    "glossary_paragraph_indices": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "normalization": "Collapse whitespace and strip margins; repair only the three logged split-word artifacts. No paraphrasing.",
+    "word_break_repairs": [
+      {
+        "criterion": "vocabulary",
+        "level": "2",
+        "from": "inappropri ately",
+        "to": "inappropriately"
+      },
+      {
+        "criterion": "conventions",
+        "level": "1",
+        "from": "capitalizatio n",
+        "to": "capitalization"
+      },
+      {
+        "criterion": "conventions",
+        "level": "4",
+        "from": "capitalizatio n",
+        "to": "capitalization"
+      }
+    ]
+  },
+  "moved_descriptor_count": 30,
+  "validation": {
+    "all_conditions_passed": true,
+    "same_prompt_skeleton": true,
+    "full_shuffled_word_multiset_equal": true,
+    "synthetic_test_only": true
+  },
+  "rubric_block_word_counts": {
+    "full_rubric": 828,
+    "names_only": 6,
+    "shuffled_rubric": 828
+  },
+  "files_sha256": {
+    "rubrics/full_rubric.json": "8f2a91b1ccfbe33dc0bb4a8f211c9276ab298c868ff6d2b5ab02e4d7c745a83a",
+    "prompts/full_rubric.txt": "6f83e6febed0f6877be2c43eea409382d1069ab4ac7d4d607c06dcfae61a0760",
+    "rubrics/names_only.json": "34f96e5347ad4973dd7090fbe2f05e95d20402fc9940f1055ab727d3121c0702",
+    "prompts/names_only.txt": "729d2114495ec4f00060437f6dc2e739ed86351fd552aae909bac565acdfc61f",
+    "rubrics/shuffled_rubric.json": "6fc411da375027d17ffdbdc3936a214716c7c60f81da0a3ef1f0e172e689927d",
+    "prompts/shuffled_rubric.txt": "533e2152d10c22ee8acc1ef4fc3c8604a8ea70fe495d8df88e1730022d05a57c",
+    "rubrics/shuffle_mapping.json": "888e9bced795d49d3b40585d3f7dd8e7ecfdab731c5be7badba2c81467d6e5c5",
+    "prompts/system_prompt.txt": "158f592256e9acf53a2f3a4af8234179141705f87d8d74ab6a273afcd7c92f69",
+    "prompts/prompt_template.txt": "37717f012d0239ea8a5dab5fa10af17090e03e18286c981b3e45ee8d459c7167"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "python_docx": "1.2.0"
+  }
+}
