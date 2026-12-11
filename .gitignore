@@ -1,3 +1,30 @@
+# Dataset files
+data/raw/
+data/processed/
+ELLIPSE-Corpus/
+
+# Model weights
+models/
+checkpoints/
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
