@@ -1,0 +1,76 @@
+{
+    "dataset": "ELLIPSE Corpus",
+    "source": "https://github.com/scrosseye/ELLIPSE-Corpus",
+    "dataset_revision": "710963bbf1acf23a28e40643d9f937d06f047dd4",
+    "official_train_size": 3911,
+    "official_test_size": 2571,
+    "total_essays": 6482,
+    "development_size": 3911,
+    "evaluation_size": 1297,
+    "unused_test_size": 1274,
+    "repeat_subset_size": 100,
+    "evaluation_ratio": 0.20009256402344955,
+    "split_seed": 42,
+    "repeat_subset_seed": 123,
+    "generation_seeds": [
+        42,
+        43,
+        44
+    ],
+    "criteria": [
+        "cohesion",
+        "syntax",
+        "vocabulary",
+        "phraseology",
+        "grammar",
+        "conventions"
+    ],
+    "allowed_scores": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+    ],
+    "baseline": {
+        "cohesion": 3.0,
+        "syntax": 3.0,
+        "vocabulary": 3.0,
+        "phraseology": 3.0,
+        "grammar": 3.0,
+        "conventions": 3.0
+    },
+    "word_count_quartiles": {
+        "0.25": 294.0,
+        "0.5": 402.0,
+        "0.75": 526.5
+    },
+    "source_files": {
+        "train": {
+            "path": "ELLIPSE_Final_github_train.csv",
+            "sha256": "782344e99668a3ff508d7410c0eb6e36da70f3b28f81c96e367f1ca04924b06c"
+        },
+        "test": {
+            "path": "test_extracted/ELLIPSE_Final_github_test.csv",
+            "sha256": "7e990c6392a9df9554d15bdd22f0b568d19095cd6676ad39cb1eaa69c977ed7a"
+        }
+    },
+    "data_quality": {
+        "excluded_essays": 0,
+        "missing_values": 0,
+        "duplicate_ids": 0,
+        "duplicate_texts": 0,
+        "invalid_scores": 0,
+        "empty_essays": 0,
+        "cross_split_overlap": 0
+    },
+    "environment": {
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6"
+    }
+}
