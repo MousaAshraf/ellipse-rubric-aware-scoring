@@ -1,0 +1,503 @@
+{
+  "model": "qwen",
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "parameter_count": 8190735360,
+  "weights_gib": 15.256433486938477,
+  "dtype": "torch.bfloat16",
+  "attention_implementation": "sdpa",
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "environment": {
+    "gpu": "NVIDIA L4",
+    "gpu_total_gib": 22.0343017578125,
+    "bf16_supported": true,
+    "cuda": "13.0",
+    "python": "3.13.18",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.0",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0",
+      "pandas": "2.2.3"
+    },
+    "nvidia_smi": "580.82.07, 23034 MiB"
+  },
+  "rubric_metadata_sha256": "869029ef0eb10233f91137b36da46dec7497d63ae0ebf637a65a25bde205f39f",
+  "generation": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 768,
+    "num_beams": 1,
+    "use_cache": true
+  },
+  "seed": 42,
+  "records": [
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130,
+        3130,
+        3130,
+        3130
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 75.91012625400003,
+      "aggregate_generated_tokens_per_second": 40.468909111294266,
+      "peak_allocated_gib": 18.23987102508545,
+      "peak_reserved_gib": 18.759765625,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929,
+        1929,
+        1929,
+        1929
+      ],
+      "generated_token_counts": [
+        559,
+        547,
+        508,
+        541
+      ],
+      "padded_input_width": 1929,
+      "seconds": 48.932921134000026,
+      "aggregate_generated_tokens_per_second": 44.03988051517821,
+      "peak_allocated_gib": 17.095186233520508,
+      "peak_reserved_gib": 17.490234375,
+      "valid_json_and_fields": 4,
+      "all_evidence_exact": 4,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows some logical sequencing of ideas, but there is repetitive and mechanical use of cohesive devices, such as the repetition of 'we' and 'the' to link ideas, and some faulty use of cohesion within and between sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The essay contains simple, compound, and complex syntactic structures, but there are some apparent errors in sentence formation, especially in more complex sentences, such as the incorrect verb tense 'start' instead of 'started'.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The essay uses a minimally adequate range of vocabulary for the topic, with some attempts to use less common vocabulary, but there are some inaccuracies in word choice and word forms.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay uses some phrases such as collocations and lexical bundles, but there are noticeable repetitions and misuses, such as the incorrect use of 'forget' instead of 'forgot'.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The essay shows some errors in grammar and usage, but overall, the grammar is mostly correct with only minor errors, such as the incorrect verb tense in 'start' instead of 'started'.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally uses appropriate conventions with few and not distracting spelling, capitalization, and punctuation errors, demonstrating a consistent use of conventions to convey meaning.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows a generally well-controlled organization with appropriate use of cohesive devices such as reference and transitional words to connect ideas. The transition between the library program and the students' participation is clear.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The essay uses a range of syntactic structures including simple, compound, and complex sentences. However, there are some errors in sentence formation, particularly in complex sentences, such as the incorrect verb form 'start' instead of 'started'.\"\n  },\n  \"vocabulary\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay demonstrates a sufficient range of vocabulary to allow flexibility and precision, with appropriate use of topic-related terms. The vocabulary is generally accurate and appropriate for the context.\"\n  },\n  \"phraseology\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a variety of phrases such as collocations and lexical bundles appropriately. There are occasional inaccuracies, but the overall use of phrases is effective and contributes to the clarity of the text.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay shows minimal errors in grammar and usage, with only a few minor issues. The overall command of grammar is strong, and the errors are negligible.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay is generally consistent in its use of conventions, with spelling, capitalization, and punctuation errors few and not distracting. The conventions support the clarity and readability of the text.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses appropriate cohesive devices such as transition words ('we listened', 'some students asked') and logical sequencing of ideas, which help connect ideas within and between sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence has a grammatical error ('start' should be 'started'), but the overall syntax includes a range of sentence structures, including simple, compound, and complex sentences.\"\n  },\n  \"vocabulary\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a sufficient range of vocabulary, including topic-related terms such as 'sunlight', 'soil', and 'vegetables', with appropriate word choice and some less common vocabulary.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a variety of phrases, including collocations and lexical bundles, but there are some noticeable repetitions and occasional colloquialisms.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There are some grammatical errors, such as 'forget' instead of 'forgot', but the overall grammar is mostly correct with minimal errors.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"This is synthetic practice text number 3.\",\n    \"justification\": \"The essay has generally consistent use of conventions, with few spelling, capitalization, and punctuation errors that do not distract from the overall meaning.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some basic cohesive devices such as repetition of ideas and simple transitions, but there is limited variety and some repetitive use of phrases. The connection between ideas is somewhat clear but not consistently well-controlled.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The essay includes a range of simple, compound, and complex sentences, but there are some errors in sentence formation, particularly in complex structures. The syntax is generally acceptable but not consistently error-free.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is minimally adequate for the topic, with some topic-related terms used appropriately. However, there is limited use of less common vocabulary and some repetition of basic words.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a range of phrases such as collocations and lexical bundles, but there is some repetition and occasional inaccuracies. The phraseology is generally appropriate but not consistently varied or precise.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are some grammatical errors, particularly in verb tense and agreement, but overall the grammar is mostly correct with minimal errors that do not significantly affect comprehension.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally follows appropriate conventions with few spelling, capitalization, and punctuation errors. The conventions are mostly consistent and do not distract from the meaning.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2011,
+        2011,
+        2011,
+        2011
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 2011,
+      "seconds": 67.50771483099993,
+      "aggregate_generated_tokens_per_second": 45.505910068064104,
+      "peak_allocated_gib": 17.17414903640747,
+      "peak_reserved_gib": 17.51953125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "generated_token_counts": [
+        456,
+        549,
+        434,
+        460
+      ],
+      "padded_input_width": 810,
+      "seconds": 43.54211694100013,
+      "aggregate_generated_tokens_per_second": 43.61294611773603,
+      "peak_allocated_gib": 16.051061153411865,
+      "peak_reserved_gib": 16.328125,
+      "valid_json_and_fields": 3,
+      "all_evidence_exact": 3,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical connection between ideas, but the essay lacks clear transitional phrases to smoothly link paragraphs and ideas.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence has a subject-verb agreement error ('start' should be 'started'), indicating some issues with syntactic accuracy.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is mostly appropriate and relevant to the topic, but some words could be more precise or varied.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The phraseology is simple and direct, but lacks more sophisticated expressions and variety in sentence structure.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence is grammatically correct, but there are multiple other errors throughout the essay, such as subject-verb agreement and tense consistency.\"\n  },\n  \"conventions\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I hope that the library will continue this program.\",\n    \"justification\": \"The essay generally follows writing conventions, but there are some punctuation and capitalization errors, such as missing commas and incorrect capitalization.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical progression in the essay, but the transitions between ideas are not consistently clear. The essay moves from describing the program to discussing challenges and then to broader implications, but the connections between these sections are not always explicit.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some issues with syntactic accuracy. However, the majority of sentences are correctly structured.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.85,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary used is generally appropriate for the topic, with some specific terms related to gardening. However, there are occasional less precise word choices, such as 'different kinds of soil' which could be more specific.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The phraseology is somewhat repetitive and lacks variety. There are instances where phrases could be more complex or varied to enhance the flow and sophistication of the writing.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains a grammatical error ('forget' should be 'forgot'), indicating some issues with tense agreement. While the overall grammar is mostly correct, there are several instances of errors that affect clarity.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay demonstrates good adherence to writing conventions, including proper capitalization, punctuation, and paragraph structure. There are very few mechanical errors, and the text is generally well-formatted.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows a logical connection between ideas, but the essay lacks more complex transitions between paragraphs and ideas.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence has a grammatical error ('start' should be 'started'), indicating some issues with sentence structure and verb tense.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is mostly appropriate and varied, but some words could be more precise or advanced.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The phraseology is simple and direct, with limited use of complex or idiomatic expressions.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains multiple grammatical errors, including subject-verb agreement and tense consistency.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay maintains consistent capitalization, punctuation, and spelling, with only minor errors.\"\n  }",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical progression, but the essay lacks clear transitions between paragraphs and ideas, leading to a moderate level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some syntactic issues.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The vocabulary is generally appropriate for the context, though there is some repetition and limited use of more advanced terms.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"It was not easy to carry the bags, but everyone helped.\",\n    \"justification\": \"The phraseology is simple and direct, with limited use of complex or varied expressions.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains multiple grammatical errors, including subject-verb agreement ('forget' should be 'forgot') and incorrect preposition use ('the tools' should be 'the tools').\"\n  },\n  \"conventions\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"This is synthetic practice text number 4.\",\n    \"justification\": \"The essay generally follows standard conventions, though it includes an unexpected concluding sentence that appears to be a test prompt.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130,
+        3130,
+        3130,
+        3130
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 76.38882511999986,
+      "aggregate_generated_tokens_per_second": 40.21530629871802,
+      "peak_allocated_gib": 18.23987102508545,
+      "peak_reserved_gib": 18.759765625,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929,
+        1929,
+        1929,
+        1929
+      ],
+      "generated_token_counts": [
+        523,
+        571,
+        622,
+        675
+      ],
+      "padded_input_width": 1929,
+      "seconds": 59.21042790199999,
+      "aggregate_generated_tokens_per_second": 40.381400451241085,
+      "peak_allocated_gib": 17.095186233520508,
+      "peak_reserved_gib": 17.490234375,
+      "valid_json_and_fields": 4,
+      "all_evidence_exact": 4,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices like 'we' and 'some students' to link ideas, but there is repetition and some mechanical use of transitions. The flow between paragraphs is generally clear but could be more varied.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are several syntax errors, such as 'start' instead of 'started', and the sentence structure is somewhat simple. The essay includes some complex sentences but with frequent errors.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is sufficient for the topic, with some topic-related terms used appropriately. However, there are some inaccuracies and limited use of more advanced vocabulary.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The essay uses some common phrases and collocations, but there is a lack of variety and some repetition. The use of phrases is generally appropriate but not always effective.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There are several grammatical errors, including subject-verb agreement issues and incorrect verb forms. The overall grammar is inconsistent and affects clarity.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally follows appropriate conventions with few spelling, capitalization, and punctuation errors. The writing is mostly clear and easy to read.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows a range of cohesive devices such as reference (we, our) and transitional phrases (after school, next), but there are some repetitive and mechanical uses, such as the repetition of 'we' and the lack of more varied transitional phrases.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are pervasive and basic errors in sentence structure and word order, such as the incorrect verb form 'start' instead of 'started'. The sentence structure is generally simple with limited use of complex and compound sentences.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is sufficient for the topic, with some topic-related terms used appropriately. However, there are limited attempts to use less common lexical items, and some basic vocabulary is used repeatedly.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The essay uses some common phrases and collocations, but there is a predominance of memorized chunks and simple phrasal patterns. There are also some repetitions of phrases, such as 'we' and 'the library'.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There are errors in grammar and usage throughout the essay, such as the incorrect verb form 'forget' instead of 'forgot'. These errors affect the clarity of the text.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally uses appropriate conventions with few and not distracting spelling, capitalization, and punctuation errors. The conventions are consistent and effective in conveying the meaning.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices like repetition of ideas and transitional phrases such as 'we listened to the teacher' and 'some students asked good questions' to connect ideas, but there are instances of repetitive and mechanical use of cohesion, such as the repetition of 'we' and 'the' in several sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a grammatical error ('start' should be 'started'), indicating pervasive and basic errors in sentence structure and word order. There are also other instances of incorrect verb tense and sentence structure throughout the essay.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary used is sufficient for the topic, with some topic-related terms used appropriately. However, there are limited attempts to use less common lexical items, and some words are used in a repetitive manner, indicating a limited range of vocabulary.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The essay uses some common phrases and collocations, such as 'make a schedule' and 'come on different days,' but there are many repetitions and some misuses of phrases, indicating a limited and somewhat mechanical use of phraseology.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains multiple grammatical errors, including incorrect verb tense ('forget' should be 'forgot') and incorrect preposition usage ('the tools' should be 'the tools'). These errors are pervasive throughout the essay, indicating significant issues with grammar and usage.\"\n  },\n  \"conventions\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"This is synthetic practice text number 3.\",\n    \"justification\": \"There are some spelling and punctuation errors, such as the missing comma in 'This is synthetic practice text number 3.' However, the majority of the text is written with generally consistent conventions, with only minor errors that are not distracting.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices like repetition of ideas and transitional phrases such as 'we listened to the teacher' and 'some students asked good questions', which connect ideas within the paragraph. However, there are instances of repetitive and mechanical use of cohesive devices, such as the repeated use of 'we' and 'they', which indicates a lack of variety.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a clear error in subject-verb agreement ('start' should be 'started'), indicating a pervasive and basic error in sentence structure. The essay also has limited use of complex sentences and some simple and compound sentences, which suggests a lack of syntactic variety and control.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a range of vocabulary related to the topic, including specific terms like 'water', 'sunlight', and 'soil'. However, there are some inaccuracies and limited use of less common lexical items, which suggests a moderate range of vocabulary with some precision.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay uses some common phrases and collocations, but there is a lack of variety and some repetition of phrases. The phrase 'we had to share what we had' is a simple and repetitive structure, indicating limited use of more complex or varied phraseology.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a clear error in subject-verb agreement ('start' should be 'started'), indicating a pervasive and basic error in grammar and usage. There are also other grammatical errors throughout the essay, such as incorrect verb tenses and sentence structure.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The first week was difficult because the weather was hot. One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay generally uses appropriate conventions with few spelling, capitalization, and punctuation errors. The only noticeable errors are minor, such as 'forget' instead of 'forgot', which are negligible and do not significantly affect the readability of the text.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130,
+        3130
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 63.9206219969999,
+      "aggregate_generated_tokens_per_second": 24.029803716116714,
+      "peak_allocated_gib": 16.750645637512207,
+      "peak_reserved_gib": 16.931640625,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929,
+        1929
+      ],
+      "generated_token_counts": [
+        567,
+        548
+      ],
+      "padded_input_width": 1929,
+      "seconds": 45.106492507999974,
+      "aggregate_generated_tokens_per_second": 24.71927959821408,
+      "peak_allocated_gib": 16.180771827697754,
+      "peak_reserved_gib": 16.37890625,
+      "valid_json_and_fields": 2,
+      "all_evidence_exact": 2,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows some use of cohesive devices, such as linking sentences with 'and' and 'some students asked good questions' to continue the discussion. However, the cohesion is limited and repetitive, with some mechanical use of connectors.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some issues with sentence structure. However, the essay includes a range of simple, compound, and complex sentences, showing some syntactic variety.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is minimally adequate for the topic, with some appropriate use of topic-related terms. However, there are limited attempts to use less common vocabulary, and some words may be used inappropriately.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay includes some use of phrases such as 'a group can finish a difficult task more quickly,' which is a simple phrase. However, there is limited variety in phrase usage, with some repetition and occasional inaccuracies.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There are some grammatical errors, such as 'forget' should be 'forgot,' indicating some issues with grammar and usage. However, the overall grammar is mostly correct with only minor errors.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally follows appropriate conventions with minimal spelling, capitalization, and punctuation errors. The conventions are mostly consistent and do not distract from the meaning.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows some logical sequencing of ideas, but there is repetitive and mechanical use of cohesive devices, such as 'we' and 'the' repeated frequently. The transition between paragraphs is somewhat clear but lacks more sophisticated connectors.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The essay includes simple, compound, and complex sentences, but there are some errors in sentence formation, such as subject-verb agreement ('start' should be 'started'). There is a limited range of syntactic structures.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a minimally adequate range of vocabulary for the topic, with some topic-related terms used occasionally. There are attempts to use less common vocabulary, but some inaccuracies are present.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay uses some common phrases and collocations, but there is noticeable repetition and occasional misuse of phrases. The phraseology is somewhat limited and lacks variety.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are some grammatical errors, such as subject-verb agreement and incorrect verb tense. However, the overall grammar is generally acceptable with minimal errors.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay has generally consistent use of conventions with few and not distracting spelling, capitalization, and punctuation errors. The overall presentation is clear and well-structured.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2011,
+        2011
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 2011,
+      "seconds": 61.06047244000001,
+      "aggregate_generated_tokens_per_second": 25.155390035825928,
+      "peak_allocated_gib": 16.22020673751831,
+      "peak_reserved_gib": 16.421875,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        810,
+        810
+      ],
+      "generated_token_counts": [
+        436,
+        496
+      ],
+      "padded_input_width": 810,
+      "seconds": 37.31037742400008,
+      "aggregate_generated_tokens_per_second": 24.979645459187623,
+      "peak_allocated_gib": 15.652575492858887,
+      "peak_reserved_gib": 15.7578125,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical progression, but the essay lacks clear transitional phrases to connect ideas between paragraphs, resulting in a moderate level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some syntactic issues.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The vocabulary is mostly appropriate and varied, but some words could be more precise or sophisticated.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"It was not easy to carry the bags, but everyone helped.\",\n    \"justification\": \"The phraseology is simple and direct, with limited use of complex or idiomatic expressions.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains multiple grammatical errors, including subject-verb agreement and tense consistency issues.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay maintains consistent capitalization, punctuation, and spelling, with only minor errors.\"\n  }",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical progression, but the essay lacks clear transitional phrases to connect ideas between paragraphs, leading to a moderate level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some syntactic issues, but the overall sentence structure is mostly clear.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The vocabulary is generally appropriate and varied, but there are some instances of repetition and limited use of more complex terms, suggesting moderate vocabulary proficiency.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The phraseology is simple and direct, with some errors in phrasing, such as 'forget' instead of 'forgot', indicating limited use of more sophisticated expressions.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence is grammatically correct, but there are several other grammatical errors throughout the essay, such as subject-verb agreement and tense consistency, indicating moderate grammar proficiency.\"\n  },\n  \"conventions\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The essay generally follows writing conventions, with some minor punctuation and spelling errors, but the overall structure and formatting are appropriate.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130,
+        3130
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 63.939471295999965,
+      "aggregate_generated_tokens_per_second": 24.02271975145487,
+      "peak_allocated_gib": 16.750645637512207,
+      "peak_reserved_gib": 16.931640625,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929,
+        1929
+      ],
+      "generated_token_counts": [
+        510,
+        615
+      ],
+      "padded_input_width": 1929,
+      "seconds": 48.85014797200006,
+      "aggregate_generated_tokens_per_second": 23.029612942929628,
+      "peak_allocated_gib": 16.180771827697754,
+      "peak_reserved_gib": 16.37890625,
+      "valid_json_and_fields": 2,
+      "all_evidence_exact": 2,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices like pronouns and transitional phrases, but there is repetition and some mechanical use of cohesion, such as the repeated use of 'we' and 'they'.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are several syntax errors, including subject-verb agreement issues and incorrect sentence structure, which affect clarity and flow.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The vocabulary is generally sufficient for the topic, but there is limited use of more complex or precise terms, and some basic vocabulary is used repeatedly.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There is limited variety in phrase usage, with some repetitive and mechanical phrases. The use of collocations is present but not consistently varied.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are multiple grammatical errors, including subject-verb agreement and incorrect verb forms, which affect the overall clarity of the text.\"\n  },\n  \"conventions\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The first week was difficult because the weather was hot. One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"There are some spelling and punctuation errors, but they are not so frequent as to distract from the overall meaning of the text.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices such as repetition of ideas and transitional phrases like 'we listened to the teacher' and 'some students asked good questions', which connect ideas within the paragraph. However, there is some repetition and limited use of varied cohesive devices, which suggests a moderate level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some basic syntax issues. While the essay uses a variety of sentence structures, there are frequent errors in complex sentences, suggesting a moderate level of syntactic control.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a range of vocabulary related to the topic, including specific terms like 'sunlight' and 'soil'. There is some appropriate use of less common vocabulary, though there are occasional inaccuracies, indicating a moderate to good level of vocabulary use.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The essay uses some common phrases and collocations, such as 'make a schedule' and 'come on different days'. However, there is a noticeable repetition of phrases and some less effective use of collocations, suggesting a moderate level of phraseological control.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.85,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains a grammar error ('forget' should be 'forgot'), indicating some basic grammatical issues. There are several other grammatical errors throughout the essay, suggesting a moderate level of grammatical accuracy.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The essay generally uses appropriate conventions with few spelling, capitalization, and punctuation errors. The majority of the text is well-formatted with minimal distractions, indicating a high level of convention use.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 56.035630458000014,
+      "aggregate_generated_tokens_per_second": 13.705565436184992,
+      "peak_allocated_gib": 16.012609481811523,
+      "peak_reserved_gib": 16.1484375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "full_rubric",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929
+      ],
+      "generated_token_counts": [
+        482
+      ],
+      "padded_input_width": 1929,
+      "seconds": 34.36836450399983,
+      "aggregate_generated_tokens_per_second": 14.024525372567679,
+      "peak_allocated_gib": 15.730637550354004,
+      "peak_reserved_gib": 15.837890625,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay shows some use of cohesive devices like repetition and transitional phrases, but there is limited variety and some mechanical use of cohesion within and between sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The essay contains a mix of simple, compound, and complex sentences, but there are some errors in sentence formation, particularly in more complex structures.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a sufficient range of vocabulary for the topic, with some topic-related terms, but there is limited precision and some occasional inaccuracy.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a variety of phrases, including collocations and lexical bundles, but there are some noticeable repetitions and occasional misuses.\"\n  },\n  \"grammar\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The essay contains some grammatical errors, particularly in verb tense and agreement, but overall the grammar is mostly correct with minimal errors.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay generally uses appropriate conventions with few and not distracting spelling, capitalization, and punctuation errors.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2011
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 2011,
+      "seconds": 54.630637291000085,
+      "aggregate_generated_tokens_per_second": 14.058045779497455,
+      "peak_allocated_gib": 15.75175142288208,
+      "peak_reserved_gib": 15.810546875,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "names_only",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        810
+      ],
+      "generated_token_counts": [
+        464
+      ],
+      "padded_input_width": 810,
+      "seconds": 32.09379223799988,
+      "aggregate_generated_tokens_per_second": 14.45762459478416,
+      "peak_allocated_gib": 15.458332061767578,
+      "peak_reserved_gib": 15.51953125,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The sentence shows some logical progression, but the essay lacks clear transitional phrases to connect ideas between paragraphs, resulting in a moderate level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating some syntactic issues.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The vocabulary is mostly appropriate and varied, but some words could be more precise or sophisticated, indicating a moderate level of vocabulary use.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The phraseology is somewhat repetitive and lacks variety, with some grammatical errors that affect clarity.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence is grammatically correct, but there are several other grammatical errors in the essay, including tense inconsistencies and subject-verb agreement issues.\"\n  },\n  \"conventions\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The library is a safe place for people to meet and exchange ideas.\",\n    \"justification\": \"The essay follows basic writing conventions, but there are some punctuation and capitalization errors, which slightly affect readability.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3130
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 3130,
+      "seconds": 55.99205468900004,
+      "aggregate_generated_tokens_per_second": 13.716231780843684,
+      "peak_allocated_gib": 16.012609481811523,
+      "peak_reserved_gib": 16.1484375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "qwen",
+      "condition": "shuffled_rubric",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1929
+      ],
+      "generated_token_counts": [
+        502
+      ],
+      "padded_input_width": 1929,
+      "seconds": 35.766949550999925,
+      "aggregate_generated_tokens_per_second": 14.03530371758991,
+      "peak_allocated_gib": 15.730637550354004,
+      "peak_reserved_gib": 15.837890625,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook. Some students asked good questions.\",\n    \"justification\": \"The essay uses some cohesive devices like reference and transitional phrases, but there are repetitive and mechanical uses, such as the repetition of 'we' and 'the' which indicate limited control over cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Last month the library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The sentence contains a subject-verb agreement error ('start' should be 'started'), indicating pervasive and basic errors in sentence structure and word order.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The vocabulary is generally sufficient for the topic, with some topic-related terms used appropriately, but there are some inaccuracies and limited use of less common lexical items.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses some common phrases and collocations, but there are repetitions and some misuses of phrases, indicating a limited range and flexibility in phraseology.\"\n  },\n  \"grammar\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"One person forget the tools, so we had to share what we had.\",\n    \"justification\": \"The sentence contains multiple grammatical errors, including subject-verb agreement and article usage, indicating errors in grammar and usage throughout the text.\"\n  },\n  \"conventions\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"This is synthetic practice text number 1.\",\n    \"justification\": \"The essay has some spelling and punctuation errors, but they are not frequent or distracting, indicating minimal use of conventions with some consistency.\"\n  }\n}"
+      ]
+    }
+  ],
+  "warmup_status": "ok"
+}

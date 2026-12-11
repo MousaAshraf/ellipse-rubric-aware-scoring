@@ -1,0 +1,94 @@
+{
+  "status": "pending_review_before_heldout_inference",
+  "models": {
+    "qwen": {
+      "model_id": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "llama": {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+    }
+  },
+  "precision": "bfloat16",
+  "quantization": null,
+  "attention_implementation": "sdpa",
+  "qwen_enable_thinking": false,
+  "generation": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 768,
+    "num_beams": 1,
+    "use_cache": true
+  },
+  "generation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "batch_size": 4,
+  "conditions": [
+    "full_rubric",
+    "names_only",
+    "shuffled_rubric"
+  ],
+  "dataset_revision": "710963bbf1acf23a28e40643d9f937d06f047dd4",
+  "evaluation_size": 1297,
+  "repeat_subset_size": 100,
+  "rubric_files_sha256": {
+    "rubrics/full_rubric.json": "8f2a91b1ccfbe33dc0bb4a8f211c9276ab298c868ff6d2b5ab02e4d7c745a83a",
+    "prompts/full_rubric.txt": "6f83e6febed0f6877be2c43eea409382d1069ab4ac7d4d607c06dcfae61a0760",
+    "rubrics/names_only.json": "34f96e5347ad4973dd7090fbe2f05e95d20402fc9940f1055ab727d3121c0702",
+    "prompts/names_only.txt": "729d2114495ec4f00060437f6dc2e739ed86351fd552aae909bac565acdfc61f",
+    "rubrics/shuffled_rubric.json": "6fc411da375027d17ffdbdc3936a214716c7c60f81da0a3ef1f0e172e689927d",
+    "prompts/shuffled_rubric.txt": "533e2152d10c22ee8acc1ef4fc3c8604a8ea70fe495d8df88e1730022d05a57c",
+    "rubrics/shuffle_mapping.json": "888e9bced795d49d3b40585d3f7dd8e7ecfdab731c5be7badba2c81467d6e5c5",
+    "prompts/system_prompt.txt": "158f592256e9acf53a2f3a4af8234179141705f87d8d74ab6a273afcd7c92f69",
+    "prompts/prompt_template.txt": "37717f012d0239ea8a5dab5fa10af17090e03e18286c981b3e45ee8d459c7167"
+  },
+  "environment": {
+    "gpu": "NVIDIA L4",
+    "gpu_total_gib": 22.0343017578125,
+    "bf16_supported": true,
+    "cuda": "13.0",
+    "python": "3.13.18",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.0",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0",
+      "pandas": "2.2.3"
+    },
+    "nvidia_smi": "580.82.07, 23034 MiB"
+  },
+  "model_runtime_config": {
+    "qwen": {
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "pad_token_id": 151643,
+      "dtype": "torch.bfloat16",
+      "parameter_count": 8190735360
+    },
+    "llama": {
+      "eos_token_id": [
+        128001,
+        128008,
+        128009
+      ],
+      "pad_token_id": 128009,
+      "dtype": "torch.bfloat16",
+      "parameter_count": 8030261248
+    }
+  },
+  "benchmark_summary_sha256": "1ebe2d56b3eecc518e289ea40f64aa62c16537808132712734c8da769cfbe9d2",
+  "projected_generation_hours": 28.31873017791674,
+  "planned_model_calls": 8982
+}

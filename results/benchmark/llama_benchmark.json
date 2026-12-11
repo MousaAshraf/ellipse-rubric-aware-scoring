@@ -1,0 +1,504 @@
+{
+  "model": "llama",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "parameter_count": 8030261248,
+  "weights_gib": 14.957527160644531,
+  "dtype": "torch.bfloat16",
+  "attention_implementation": "sdpa",
+  "eos_token_id": [
+    128001,
+    128008,
+    128009
+  ],
+  "pad_token_id": 128009,
+  "environment": {
+    "gpu": "NVIDIA L4",
+    "gpu_total_gib": 22.0343017578125,
+    "bf16_supported": true,
+    "cuda": "13.0",
+    "python": "3.13.18",
+    "packages": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.0",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0",
+      "pandas": "2.2.3"
+    },
+    "nvidia_smi": "580.82.07, 23034 MiB"
+  },
+  "rubric_metadata_sha256": "869029ef0eb10233f91137b36da46dec7497d63ae0ebf637a65a25bde205f39f",
+  "generation": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 768,
+    "num_beams": 1,
+    "use_cache": true
+  },
+  "seed": 42,
+  "records": [
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148,
+        3148,
+        3148,
+        3148
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 71.2721246179999,
+      "aggregate_generated_tokens_per_second": 43.102405273662356,
+      "peak_allocated_gib": 17.9023756980896,
+      "peak_reserved_gib": 18.580078125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947,
+        1947,
+        1947,
+        1947
+      ],
+      "generated_token_counts": [
+        488,
+        480,
+        490,
+        505
+      ],
+      "padded_input_width": 1947,
+      "seconds": 41.97261233200015,
+      "aggregate_generated_tokens_per_second": 46.76859244482617,
+      "peak_allocated_gib": 16.782581329345703,
+      "peak_reserved_gib": 17.169921875,
+      "valid_json_and_fields": 4,
+      "all_evidence_exact": 4,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The writer uses transitional words like 'However' to connect ideas, but the sentence structure and cohesion are not consistently well-controlled throughout the text.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The writer uses a range of syntactic structures, including simple and complex sentences, but there are occasional errors in sentence formation, especially in more complex sentences.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The writer uses a sufficient range of vocabulary to allow flexibility and precision, but there is no precise use of subtle word meanings, and topic-related terms are only used occasionally.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The writer uses phrases like 'We had different ideas at the beginning' to convey subtle meanings, but there are occasional inaccuracies and colloquialisms.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The writer uses grammatical structures correctly, with minimal errors in grammar and usage, but there are some minor inaccuracies.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The writer uses conventions consistently to convey meaning, with spelling, capitalization, and punctuation errors few and not distracting.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 1,\n    \"evidence\": \"In my opinion, activities outside a classroom can help students learn many things.\",\n    \"justification\": \"This sentence clearly signals a shift in the essay's focus and uses a cohesive device to connect the idea of the garden project to a broader concept.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"This sentence uses a simple sentence structure to convey a basic idea, but the essay also contains some more complex sentences, such as the one in the previous paragraph.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a range of vocabulary, including some topic-related terms like 'plants' and'soil', but also some less common words like 'cooperation'.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The essay uses some idiomatic phrases, such as 'listen to each other', but also some more common phrases, like'make a simple plan'.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 1,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The essay uses a range of grammatical structures, including some more complex sentences, but with only a few errors in grammar and usage.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 1,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The essay uses conventions consistently and effectively, with only a few minor errors in spelling, capitalization, and punctuation.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 1,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses cohesive devices, such as transitional words and phrases, to connect ideas across sentences and paragraphs, but there are some repetitive and mechanical uses of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The essay demonstrates a range of simple, compound, and complex syntactic structures, but there are some apparent errors in sentence formation, especially in more complex sentences.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a minimally adequate range of vocabulary for the topic, but there is no precise use of subtle word meanings, and topic-related terms are only used occasionally.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"A garden is only one example of a project that a community can do when people agree on a common goal.\",\n    \"justification\": \"The essay demonstrates an evident use of phrases, such as idioms and collocations, but without much variety, and there are some noticeable repetitions and misuses.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 1,\n    \"evidence\": \"We decided to make a schedule so that people could come on different days.\",\n    \"justification\": \"The essay demonstrates a minimal number of errors in grammar and usage, and the rules of grammar and usage are generally used correctly.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 1,\n    \"evidence\": \"Our town has a small public library near the bus station.\",\n    \"justification\": \"The essay demonstrates a generally consistent use of appropriate conventions to convey meaning, with few and not distracting spelling, capitalization, and punctuation errors.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' to connect ideas within a sentence demonstrates a basic cohesive device, but the essay lacks a clear logical sequencing of ideas and cohesive devices used are limited in type.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"It was not easy to carry the bags, but everyone helped.\",\n    \"justification\": \"The essay demonstrates a range of syntactic structures, including simple, compound, and complex sentences, but there are some apparent errors in sentence formation, especially in more complex sentences.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"a group can finish a difficult task more quickly\",\n    \"justification\": \"The essay demonstrates a minimally adequate range of vocabulary for the topic, with no precise use of subtle word meanings, but attempts to use less common vocabulary such as 'cooperation' and 'neighborhood'.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay demonstrates an evident use of phrases such as idioms and collocations, but without much variety, with some noticeable repetitions and misuses.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The essay demonstrates a minimal number of errors in grammar and usage, but the rules of English grammar and usage are generally well-controlled.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"At the end of the month we were proud of the garden.\",\n    \"justification\": \"The essay demonstrates a generally consistent use of appropriate conventions to convey meaning, with spelling, capitalization, and punctuation errors few and not distracting.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2029,
+        2029,
+        2029,
+        2029
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 2029,
+      "seconds": 63.659118087000024,
+      "aggregate_generated_tokens_per_second": 48.25703045087174,
+      "peak_allocated_gib": 16.859270572662354,
+      "peak_reserved_gib": 17.251953125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        828,
+        828,
+        828,
+        828
+      ],
+      "generated_token_counts": [
+        427,
+        482,
+        462,
+        442
+      ],
+      "padded_input_width": 828,
+      "seconds": 36.31108547900021,
+      "aggregate_generated_tokens_per_second": 49.92965580851369,
+      "peak_allocated_gib": 15.738205909729004,
+      "peak_reserved_gib": 15.875,
+      "valid_json_and_fields": 4,
+      "all_evidence_exact": 3,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The essay smoothly transitions between ideas, but this sentence feels slightly disconnected from the previous one.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I visit the library with my brother because we can read there after school.\",\n    \"justification\": \"The sentence structure is generally clear, but some sentences lack variation and could be improved.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The learner uses a range of vocabulary, including some technical terms, but some words feel a bit generic.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay lacks idiomatic expressions and fixed phrases, which would enhance the writing's natural flow.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The learner demonstrates a good understanding of basic sentence structures, but some sentences could be improved for clarity.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"To conclude, I believe this experience was helpful for our school and the neighborhood.\",\n    \"justification\": \"The essay is generally free of spelling and punctuation errors, but some minor issues could be addressed.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 1,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The sentence provides a clear contrast to the previous idea and shows a logical connection between the ideas of activities outside the classroom and the importance of clear instructions.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"I visit the library with my brother because we can read there after school.\",\n    \"justification\": \"The sentence has a clear subject-verb-object structure and uses a subordinate clause to provide additional information, but the word order is not always logical or idiomatic.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a range of vocabulary related to gardening and community projects, but some words, such as'vegetables', are not particularly complex or nuanced.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.7,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses some idiomatic expressions, such as 'finish a difficult task', but the language is not particularly sophisticated or varied.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.6,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The essay shows some errors in verb tense and subject-verb agreement, such as the use of the present perfect tense in the phrase 'The first week was difficult'.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 1,\n    \"evidence\": \"I also think families could take part in activities like this.\",\n    \"justification\": \"The essay is well-formatted and uses proper punctuation, capitalization, and spelling, with only a few minor errors.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 1,\n    \"evidence\": \"In my opinion, activities outside a classroom can help students learn many things. They can practice talking with other people and solve problems together.\",\n    \"justification\": \"The essay has a clear topic sentence and supporting ideas, but the connections between paragraphs could be smoother.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 1,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence structure is mostly simple, but there are some awkward phrasings and word order issues.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 1,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The vocabulary is generally suitable for the topic and level of the essay, but there are some overused or simplistic words.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 1,\n    \"evidence\": \"A short example can make the work easier, and a written plan can help everyone remember the next step.\",\n    \"justification\": \"The phraseology is mostly straightforward and lacks idiomatic expressions or nuanced phrasing.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 1,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The grammar is mostly correct, but there are some errors in verb tense, subject-verb agreement, and sentence structure.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 1,\n    \"evidence\": \"This is synthetic practice text number 3.\",\n    \"justification\": \"The essay follows the basic conventions of spelling, punctuation, and capitalization, but the inclusion of the 'This is synthetic practice text number 3' line is not typical of a real essay.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The essay transitions smoothly between ideas, but the connection between this sentence and the previous one could be clearer.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.7,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence structure is mostly simple, but some sentences, like this one, have a somewhat awkward word order.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"practise talking with other people\",\n    \"justification\": \"The learner uses a range of vocabulary, including some more complex words like 'practise' and'responsibility'.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 0.6,\n    \"evidence\": \"A garden is only one example of a project that a community can do when people agree on a common goal.\",\n    \"justification\": \"The learner uses some idiomatic expressions, but the phraseology is not consistently sophisticated.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 0.6,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The learner makes some errors in verb tense and subject-verb agreement, but the overall grammar is generally correct.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"This is synthetic practice text number 4.\",\n    \"justification\": \"The learner follows most of the conventions of spelling, punctuation, and capitalization, but there are a few minor errors.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 4,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148,
+        3148,
+        3148,
+        3148
+      ],
+      "generated_token_counts": [
+        768,
+        768,
+        768,
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 71.40835912600005,
+      "aggregate_generated_tokens_per_second": 43.02017351469253,
+      "peak_allocated_gib": 17.9023756980896,
+      "peak_reserved_gib": 18.580078125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 4,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947,
+        1947,
+        1947,
+        1947
+      ],
+      "generated_token_counts": [
+        504,
+        474,
+        419,
+        495
+      ],
+      "padded_input_width": 1947,
+      "seconds": 41.890645920000225,
+      "aggregate_generated_tokens_per_second": 45.16521429660471,
+      "peak_allocated_gib": 16.782581329345703,
+      "peak_reserved_gib": 17.169921875,
+      "valid_json_and_fields": 4,
+      "all_evidence_exact": 3,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The use of 'however' to contrast ideas and the explanation of the importance of clear instructions demonstrates effective use of cohesive devices.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence demonstrates a range of syntactic structures, including a complex sentence with a dependent clause, although there may be minor errors in sentence formation.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of topic-related terms such as 'water','sunlight', and'soil' demonstrates a sufficient range of vocabulary, although there may be some inaccuracy in the use of 'different kinds of soil'.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"kick the bucket, rain cats and dogs\",\n    \"justification\": \"The essay does not demonstrate a wide range of phrases, such as idioms, collocations, and lexical bundles, to convey precise and subtle meanings, but some phrases are present, such as'make a garden'.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The sentence demonstrates some errors in grammar and usage, such as the use of a comma splice, but the overall command of grammar is sufficient.\"\n  },\n  \"conventions\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"There are also some problems.\",\n    \"justification\": \"The use of capitalization and punctuation is generally consistent, but there may be some minor errors in spelling, capitalization, and punctuation.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words like 'and' connects ideas across sentences, showing a good range of cohesive devices.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The sentence has a simple and compound structure, but the use of a comma splice (two independent clauses joined by a comma) indicates some errors in sentence formation.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The essay uses a sufficient range of vocabulary to allow flexibility and precision, including topic-related terms like 'water' and'sunlight'.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The essay uses a flexible and effective use of phrases, such as collocations like 'finish a task', but with some repetition and inaccuracy.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The essay has some errors in grammar and usage, such as the use of a comma splice, but overall, the command of grammar is sufficient.\"\n  },\n  \"conventions\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"This is synthetic practice text number 2.\",\n    \"justification\": \"The essay has generally consistent use of appropriate conventions to convey meaning, with some minor errors in spelling and punctuation.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"This sentence shows cohesive use of a transitional phrase to connect ideas across sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"This sentence shows simple syntactic structure, but with some apparent errors in word order and coordination.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"I did not know much about plants.\",\n    \"justification\": \"This sentence shows sufficient range of vocabulary to allow flexibility and precision, with some inaccuracy in word choice.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"This sentence shows flexible and effective use of a variety of phrases, such as idioms and collocations, to convey precise meanings.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"This sentence shows some errors in grammar and usage, such as verb tense consistency.\"\n  },\n  \"conventions\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"Our town has a small public library near the bus station.\",\n    \"justification\": \"This sentence shows generally consistent use of conventions to convey meaning, with some minor errors in spelling and punctuation.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' to connect ideas within a sentence and between sentences demonstrates a good control of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I visit the library with my brother because we can read there after school.\",\n    \"justification\": \"The sentence contains a mix of simple and complex structures, but the use of a subordinate clause 'because' suggests some apparent errors in sentence formation.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of topic-related terms 'water','sunlight', and'soil' demonstrates a sufficient range of vocabulary, but the lack of precise use of subtle word meanings is evident.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The use of a memorized chunk 'we listened to the teacher' and a lexical bundle 'wrote notes in our notebook' demonstrates a flexible and effective use of phrases, but with some repetition.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The use of a subordinate clause 'because' suggests some errors in grammar and usage, and the lack of a clear subject-verb agreement is evident.\"\n  },\n  \"conventions\": {\n    \"score\": 2.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Our town has a small public library near the bus station.\",\n    \"justification\": \"The use of correct capitalization and punctuation demonstrates a generally consistent use of conventions, but the lack of attention to spelling errors is evident.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148,
+        3148
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 60.77859308300003,
+      "aggregate_generated_tokens_per_second": 25.272055868460438,
+      "peak_allocated_gib": 16.434529781341553,
+      "peak_reserved_gib": 16.787109375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947,
+        1947
+      ],
+      "generated_token_counts": [
+        439,
+        459
+      ],
+      "padded_input_width": 1947,
+      "seconds": 34.94281408400002,
+      "aggregate_generated_tokens_per_second": 25.699132240502223,
+      "peak_allocated_gib": 15.87357234954834,
+      "peak_reserved_gib": 16.08203125,
+      "valid_json_and_fields": 2,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' and 'the different kinds of' indicates a cohesive relationship between ideas.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The use of a complex sentence structure, including an independent and dependent clause, demonstrates a range of syntactic structures.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The use of the phrase 'finish a difficult task' indicates an attempt to use more complex vocabulary, although not always precise.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"The use of the phrase'start a program' indicates an attempt to use a variety of phrases, although some inaccuracies are present.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"Some students asked good questions.\",\n    \"justification\": \"The use of the verb 'asked' in the past tense demonstrates a command of grammar and usage.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The use of correct capitalization and punctuation demonstrates a generally consistent use of conventions.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"In my opinion, activities outside a classroom can help students learn many things.\",\n    \"justification\": \"The writer uses a cohesive device such as a transition word 'in my opinion' to connect the idea of the garden project to a broader concept of learning outside the classroom.\"\n  },\n  \"syntax\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The writer uses a simple sentence structure to convey a basic idea, but the sentence is not particularly complex or varied.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The writer uses a range of vocabulary related to the topic of gardening, including some less common terms like 'kinds of soil'.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The writer uses some idiomatic phrases such as 'had different ideas' and'made a simple plan', but the range of phrases is not particularly varied.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"Some students asked good questions.\",\n    \"justification\": \"The writer uses basic grammatical structures correctly, with minimal errors in grammar and usage.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 0.95,\n    \"evidence\": \"At the end of the month we were proud of the garden.\",\n    \"justification\": \"The writer uses conventions such as capitalization and punctuation correctly, with few and not distracting errors.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2029,
+        2029
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 2029,
+      "seconds": 58.155530817,
+      "aggregate_generated_tokens_per_second": 26.41193328341175,
+      "peak_allocated_gib": 15.912978649139404,
+      "peak_reserved_gib": 16.0859375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        828,
+        828
+      ],
+      "generated_token_counts": [
+        459,
+        481
+      ],
+      "padded_input_width": 828,
+      "seconds": 34.58058524799981,
+      "aggregate_generated_tokens_per_second": 27.182882917066046,
+      "peak_allocated_gib": 15.356568336486816,
+      "peak_reserved_gib": 15.4453125,
+      "valid_json_and_fields": 2,
+      "all_evidence_exact": 2,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The sentence shows cohesion by linking ideas from the program to specific topics, but the transition between ideas is not always smooth.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The sentence has a basic subject-verb-object structure, but the word order is not always logical, and some clauses feel disconnected.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The vocabulary is generally adequate, but some words like 'program' and'schedule' could be more precise in context.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 0.7,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The phraseology is often direct and lacks idiomatic expressions, but some sentences have a clear and concise structure.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The grammar is generally correct, but there are some errors in verb tense and subject-verb agreement, such as 'The garden needs water every day'.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"I also think families could take part in activities like this.\",\n    \"justification\": \"The conventions, including spelling, punctuation, and capitalization, are mostly correct, with only minor errors.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"In my opinion, activities outside a classroom can help students learn many things.\",\n    \"justification\": \"The essay uses transitional phrases and sentences to link ideas, but some paragraphs feel disconnected, and the writer could improve paragraph-level cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The essay contains some grammatically correct sentences, but also shows evidence of incomplete or incorrect sentence structure, such as the lack of a verb in this sentence.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"I think a group can finish a difficult task more quickly.\",\n    \"justification\": \"The writer uses a range of vocabulary, including some complex words like 'cooperation' and 'patience', but some words, such as 'program', are used in a relatively straightforward way.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The essay contains some idiomatic expressions and phrases, but the writer could improve their use of collocations and fixed expressions.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 0.7,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The essay contains some grammatical errors, such as subject-verb agreement and tense consistency issues, which detract from the overall coherence of the text.\"\n  },\n  \"conventions\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"This is synthetic practice text number 2.\",\n    \"justification\": \"The essay contains some spelling and punctuation errors, but also shows evidence of attention to conventional formatting and layout.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 2,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148,
+        3148
+      ],
+      "generated_token_counts": [
+        768,
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 60.74102358400023,
+      "aggregate_generated_tokens_per_second": 25.287687124268302,
+      "peak_allocated_gib": 16.434529781341553,
+      "peak_reserved_gib": 16.787109375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 2,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947,
+        1947
+      ],
+      "generated_token_counts": [
+        466,
+        451
+      ],
+      "padded_input_width": 1947,
+      "seconds": 35.45794511200029,
+      "aggregate_generated_tokens_per_second": 25.86162275065548,
+      "peak_allocated_gib": 15.87357234954834,
+      "peak_reserved_gib": 16.08203125,
+      "valid_json_and_fields": 2,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' and 'the different kinds of' connects ideas across sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence has a complex structure with an independent and a dependent clause, but there is some apparent error in word order.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The use of topic-related terms like 'ideas', 'listen', and'simple plan' shows a sufficient range of vocabulary.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The use of idiomatic expressions like 'listen to each other' and'make a simple plan' shows some variety of phrases.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"Some students asked good questions.\",\n    \"justification\": \"The use of the verb 'asked' in the past tense shows some command of grammar, but there may be errors in other parts of the sentence.\"\n  },\n  \"conventions\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The use of punctuation and capitalization is generally consistent, but there may be some minor errors.\"\n  }\n}",
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The use of 'However' shows a clear shift in idea, and the sentence structure is complex, indicating a good level of cohesion.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The sentence has a simple structure, but it contains a compound predicate, indicating some control over syntax.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 0.7,\n    \"evidence\": \"patience and responsibility\",\n    \"justification\": \"The use of these words shows a sufficient range of vocabulary, but the context suggests that they may not be used with precision.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.0,\n    \"confidence\": 0.6,\n    \"evidence\": \"kick the bucket, rain cats and dogs\",\n    \"justification\": \"These idioms are not used in the essay, but the text shows some use of common phrases, such as'make a simple plan'.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"Some students asked good questions.\",\n    \"justification\": \"The sentence has a simple structure, but the use of the present tense and the correct formation of the sentence indicate some control over grammar.\"\n  },\n  \"conventions\": {\n    \"score\": 2.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The use of capital letters and punctuation is generally consistent, but there are some minor errors, such as the lack of a comma after 'hot'.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 53.5999472110002,
+      "aggregate_generated_tokens_per_second": 14.328372320530663,
+      "peak_allocated_gib": 15.701200008392334,
+      "peak_reserved_gib": 15.89453125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "full_rubric",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947
+      ],
+      "generated_token_counts": [
+        456
+      ],
+      "padded_input_width": 1947,
+      "seconds": 31.187912656000208,
+      "aggregate_generated_tokens_per_second": 14.621049027218904,
+      "peak_allocated_gib": 15.424734115600586,
+      "peak_reserved_gib": 15.505859375,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' and 'the different kinds of' indicates a cohesive relationship between ideas.\"\n  },\n  \"syntax\": {\n    \"score\": 3.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The use of a complex sentence structure, including a subordinate clause, demonstrates a good command of syntax.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The garden needs water every day, and some friends live far away from the school.\",\n    \"justification\": \"The use of topic-related vocabulary such as 'garden', 'water', and'school' demonstrates a sufficient range of vocabulary.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"It did not have many vegetables yet, but we learned about patience and responsibility.\",\n    \"justification\": \"The use of a common phrase 'it did not have many' demonstrates a good command of phraseology, but with some repetition.\"\n  },\n  \"grammar\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"If another group joins us next year, we can explain our experience to them and help them avoid some of the mistakes we made.\",\n    \"justification\": \"The use of a conditional sentence structure and correct verb forms demonstrates a good command of grammar.\"\n  },\n  \"conventions\": {\n    \"score\": 4.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The use of correct punctuation and capitalization demonstrates a generally consistent use of conventions.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        2029
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 2029,
+      "seconds": 52.346454386999994,
+      "aggregate_generated_tokens_per_second": 14.671480790697627,
+      "peak_allocated_gib": 15.442201137542725,
+      "peak_reserved_gib": 15.521484375,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "names_only",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        828
+      ],
+      "generated_token_counts": [
+        494
+      ],
+      "padded_input_width": 828,
+      "seconds": 32.84579747299995,
+      "aggregate_generated_tokens_per_second": 15.039975826620745,
+      "peak_allocated_gib": 15.158562660217285,
+      "peak_reserved_gib": 15.201171875,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 1,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 0.9,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The sentence shows cohesion by linking ideas from the program to specific topics, but the transition between ideas is not always smooth.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 0.8,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"The sentence has a basic subject-verb-object structure, but the word order is not always logical, and some clauses are not fully integrated.\"\n  },\n  \"vocabulary\": {\n    \"score\": 3.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"patience and responsibility\",\n    \"justification\": \"The essay uses a range of vocabulary, including some complex words, but some words, such as'vegetables' and 'tools', are basic and could be replaced with more precise terms.\"\n  },\n  \"phraseology\": {\n    \"score\": 3.0,\n    \"confidence\": 0.8,\n    \"evidence\": \"However, teachers should explain the instructions carefully because students may not understand every word.\",\n    \"justification\": \"The essay uses some idiomatic expressions, such as 'in my opinion', but the phraseology is not consistently idiomatic or varied.\"\n  },\n  \"grammar\": {\n    \"score\": 2.5,\n    \"confidence\": 0.7,\n    \"evidence\": \"We listened to the teacher and wrote notes in our notebook.\",\n    \"justification\": \"The essay shows some basic grammatical control, but there are errors, such as the missing verb in 'Last month the library start a program', and some verb tenses are not consistently used.\"\n  },\n  \"conventions\": {\n    \"score\": 4.5,\n    \"confidence\": 0.9,\n    \"evidence\": \"To conclude, I believe this experience was helpful for our school and the neighborhood.\",\n    \"justification\": \"The essay is well-formatted, with correct capitalization, punctuation, and spelling, but there are some minor errors, such as'start' instead of'started'.\"\n  }\n}"
+      ]
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 1,
+      "stress": true,
+      "status": "ok",
+      "input_token_counts": [
+        3148
+      ],
+      "generated_token_counts": [
+        768
+      ],
+      "padded_input_width": 3148,
+      "seconds": 53.60421605399961,
+      "aggregate_generated_tokens_per_second": 14.327231261554784,
+      "peak_allocated_gib": 15.701200008392334,
+      "peak_reserved_gib": 15.89453125,
+      "valid_json_and_fields": null,
+      "all_evidence_exact": null,
+      "synthetic_outputs": []
+    },
+    {
+      "model": "llama",
+      "condition": "shuffled_rubric",
+      "batch_size": 1,
+      "stress": false,
+      "status": "ok",
+      "input_token_counts": [
+        1947
+      ],
+      "generated_token_counts": [
+        471
+      ],
+      "padded_input_width": 1947,
+      "seconds": 32.20486654199976,
+      "aggregate_generated_tokens_per_second": 14.62511882748368,
+      "peak_allocated_gib": 15.424734115600586,
+      "peak_reserved_gib": 15.505859375,
+      "valid_json_and_fields": 1,
+      "all_evidence_exact": 0,
+      "synthetic_outputs": [
+        "{\n  \"cohesion\": {\n    \"score\": 3.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"We talked about water, sunlight, and the different kinds of soil.\",\n    \"justification\": \"The use of transitional words 'and' and 'the different kinds of' connects ideas across sentences.\"\n  },\n  \"syntax\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"The program was important for me because I did not know much about plants.\",\n    \"justification\": \"The sentence has a complex structure with an independent and a dependent clause, but there is some apparent error in word order.\"\n  },\n  \"vocabulary\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"We had different ideas at the beginning, but we listened to each other and made a simple plan.\",\n    \"justification\": \"The essay uses a sufficient range of vocabulary, including topic-related terms and less common lexical items, but there are some inaccuacies.\"\n  },\n  \"phraseology\": {\n    \"score\": 2.5,\n    \"confidence\": 1.0,\n    \"evidence\": \"A garden is only one example of a project that a community can do when people agree on a common goal.\",\n    \"justification\": \"The essay uses a variety of phrases, such as idioms and collocations, but there are some noticeable repetitions and misuses.\"\n  },\n  \"grammar\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The first week was difficult because the weather was hot.\",\n    \"justification\": \"There are some errors in grammar and usage, such as the incorrect use of the present perfect tense.\"\n  },\n  \"conventions\": {\n    \"score\": 2.0,\n    \"confidence\": 1.0,\n    \"evidence\": \"The library start a program for young people who want to learn how to make a garden.\",\n    \"justification\": \"There are spelling, capitalization, and punctuation errors, such as the incorrect use of the verb tense and capitalization.\"\n  }\n}"
+      ]
+    }
+  ],
+  "warmup_status": "ok"
+}
