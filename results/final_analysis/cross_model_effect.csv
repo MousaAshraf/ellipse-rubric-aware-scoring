@@ -1,0 +1,2 @@
+contrast,qwk_effect_difference,ci_low,ci_high,finite_replicates,ci_reliable
+Qwen full-names minus Llama full-names,-0.06884687010377868,-0.0921780042971787,-0.04570530487604394,10000,True

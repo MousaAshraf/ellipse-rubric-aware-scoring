@@ -1,0 +1,20 @@
+{
+  "matched_essays": 800,
+  "planned_essays": 1297,
+  "checkpoints": 1292,
+  "planned_checkpoints": 2250,
+  "analysis_status": "exploratory_partial",
+  "common_valid_n_by_criterion": {
+    "cohesion": 635,
+    "syntax": 635,
+    "vocabulary": 635,
+    "phraseology": 635,
+    "grammar": 635,
+    "conventions": 635
+  },
+  "bootstrap_replicates": 10000,
+  "permutation_replicates": 10000,
+  "manual_evidence_audit_available_rows": 134,
+  "manual_review_completed": false,
+  "human_individual_rating_analysis_completed": false
+}

@@ -1,0 +1,13 @@
+model,condition,confidence_band,n,mae
+llama,full_rubric,"(0.25, 0.5]",42,1.1904761904761905
+llama,full_rubric,"(0.5, 0.75]",810,0.9530864197530864
+llama,full_rubric,"(0.75, 1.0]",3888,0.7866512345679012
+llama,names_only,"(0.25, 0.5]",14,1.7857142857142858
+llama,names_only,"(0.5, 0.75]",909,1.3921892189218923
+llama,names_only,"(0.75, 1.0]",3823,1.210044467695527
+llama,shuffled_rubric,"(0.25, 0.5]",4,1.25
+llama,shuffled_rubric,"(0.5, 0.75]",726,1.3023415977961432
+llama,shuffled_rubric,"(0.75, 1.0]",3974,1.0291897332662305
+qwen,full_rubric,"(0.75, 1.0]",4332,0.8448753462603878
+qwen,names_only,"(0.75, 1.0]",4554,1.1935660957400087
+qwen,shuffled_rubric,"(0.75, 1.0]",4278,1.0351799906498365
