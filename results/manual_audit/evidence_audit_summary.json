@@ -1,0 +1,18 @@
+{
+  "planned_essays": 30,
+  "planned_rows": 180,
+  "reviewed_available_rows": 106,
+  "distinct_available_essays": 21,
+  "complete_all_six_essays": 15,
+  "complete_all_six_rows": 90,
+  "missing_planned_rows": 74,
+  "reviewed_categories": {
+    "relevant but insufficient": 44,
+    "relevant and reasonably supportive": 36,
+    "absent/non-verbatim": 21,
+    "verbatim but irrelevant": 5
+  },
+  "exact_literal_quote_count": 85,
+  "notes_present": 106,
+  "interpretation": "Descriptive exploratory single-reviewer audit with AI guidance on evaluation categories; missing planned cases not replaced. Matched subset is a sensitivity check, not a confirmatory test."
+}
